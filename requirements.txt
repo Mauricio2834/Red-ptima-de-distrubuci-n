@@ -1,0 +1,8 @@
+streamlit>=1.32.0
+osmnx>=1.9.0
+networkx>=3.2.0
+numpy>=1.26.0
+pandas>=2.1.0
+matplotlib>=3.8.0
+folium>=0.15.0
+streamlit-folium>=0.18.0
